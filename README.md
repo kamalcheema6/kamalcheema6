@@ -10,6 +10,10 @@ I design and build backend systems and lead teams that deliver them. I have arou
 
 [Connect on LinkedIn](https://www.linkedin.com/in/kamaljit-kaur-b14ba053/)
 
+## Featured Projects
+
+**[Backend Interview Lab](https://github.com/kamalcheema6/backend-interview-lab)** — Reproducible NestJS and MySQL experiments for concurrent checkout, idempotent retries, and backend performance. In the last-unit test, 20 concurrent buyers produced one committed order, 19 sold-out responses, and zero remaining stock.
+
 ## Selected work
 
 - **NFT marketplace** — Designed the backend architecture and contributed to implementation for primary and secondary sales, including lazy minting. Guided backend and frontend developers on how the marketplace workflows fit together.
