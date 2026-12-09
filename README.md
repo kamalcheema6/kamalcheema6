@@ -1,4 +1,4 @@
-# Kamaljit Kaur Cheema
+# Kamaljit Kaur
 
 **Backend Team Lead · Node.js & TypeScript · System Design**
 
